@@ -3,8 +3,13 @@
 /* reset */
 a { text-decoration: none; color: inherit; }
 body, select, input { font:normal 16px "nanum",sans-serif; color: #333; }
-html, body { width: 100%; height: 100%; }/* 부가 */
 body { min-width: 320px; }
+html, body { width: 100%; height: 100%;
+  overflow-y: scroll;/* 항상 스크롤 공간 확보 */
+  scrollbar-width: none;/* firefox 대응 */
+  -ms-overflow-style: none;/* ie(인터넷익스플로어) 대응 */
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; }
 
 /* fontawesome */
 .icon { font-size: 24px; }
